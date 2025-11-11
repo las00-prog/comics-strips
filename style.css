@@ -1,0 +1,97 @@
+* {
+  margin: 0;
+  padding: 0;
+  border-collapse: collapse;
+}
+
+body {
+  background-color: #ffffff;
+  color: #fff;
+  text-align: center;
+}
+
+
+header {
+  background-color: #434343;
+  border: 6px solid;
+  padding: 40px 0;
+}
+
+
+h1 {
+  color: white;
+  display:block;
+  padding-bottom: 10px;
+  font-size: 36px;
+  letter-spacing: 2px;
+}
+
+
+.grid-container {
+  width: 90%;
+  display: grid;
+  margin: 40px auto;
+  grid-template-columns:auto auto auto auto;
+  gap: 25px;
+}
+
+
+
+.comic{
+  background-color: rgb(43, 43, 43);
+  border-radius: 16px;
+  border: 1px solid #fff;
+  padding: 50px;
+  text-align: center;
+  box-shadow: 0 4px 8px black;
+  width: 230px;
+}
+
+
+.comic:hover{
+  border: 2px solid black;
+  box-shadow: 0 6px 15px black;
+}
+
+
+.imagen-comic{
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  box-shadow: 0 6px 15px black;
+}
+
+
+.autor{
+  text-align: left;
+  font-weight: 300;
+  font-size: 17px;
+  color:white;
+  margin-top: 5px;
+}
+
+
+.nombre{
+  text-align: left;
+  font-weight: 600;
+  font-size: 20px;
+  color: #fff;
+  margin-top: 5px;
+}
+
+a{
+  display:inline-block;
+  background-color: #7fff00;
+  color: black;
+  font-weight: bold;
+  padding: 8px 20px;
+  border-radius: 4px;
+  margin-top: 15px;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+
+.boton{
+  background-color: #aaff33;
+}
